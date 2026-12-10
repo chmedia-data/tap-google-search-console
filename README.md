@@ -114,6 +114,7 @@ This tap:
   - Filters: site_url, searchType, startDate (bookmark, at the earliest 2026-05-18, the first day Google provides), endDate (current date)
   - Bookmark: date (date-time)
 - The API returns no position and no query breakdown for generative AI features
+- The page breakdown returns at most 5,000 rows per day. Rows are sorted by clicks, so every page with clicks is included, but on large properties pages with only impressions are cut off and page-level impressions are undercounted. Date, country and device are not affected. Requests filtered by device return more pages.
 - Transformations: Fields camelCase to snake_case, denest dimensions key/values, remove keys list node
 
 ## Authentication
